@@ -35,7 +35,8 @@
 - [让跨会话的任务保持上下文连续](/posts/learn-harness-engineering/cross-session-continuity): 通过进度文件、决策日志与 Git 提交，让跨会话的长任务保持上下文连续。
 - [让 agent 每次工作前先初始化](/posts/learn-harness-engineering/initialize-before-work): 在 agent 开始干活前，先用独立阶段搭好环境、跑通验证命令、理清项目结构。
 - [给 Agent 划清每次任务的边界](/posts/learn-harness-engineering/task-boundaries): agent 的注意力是有限资源，用显式的任务边界避免过度延伸与不足完成。
-- [Pi Durable：把 Agent 做成服务时，缺的不是 API，而是 Durable Harness](/posts/2026-11/pi-durable): 从本地 Pi 到可嵌入 runtime：为什么 Web 集成不够，以及 Pi Durable / Cloudflare PiHarness 如何用 checkpoint、replay、Documents 把长跑 agent 做硬。
+- [Pi Durable：持续可恢复](/posts/2026-11/pi-durable): 可嵌入的 agent harness：checkpoint、replay、Documents，以及 Cloudflare 上的一次落地。
+- [Pi Durable Hello：核心概念拆解梳理](/posts/2026-11/pi-durable-hello): 从 hello 到 watch：entry、task、submission、document，以及 crash 恢复与 requestId。
 - [将 Git Graph 移植到 Orca ADE](/posts/2026-11/orca-git-graph): 拆解将 vscode-git-graph 移植到 Orca 的工程全链路：Trusted Worker 进程模型、全宽 Custom Editor 体验跃迁，以及 Git 操作逻辑与边界的深度避坑指南。
 - [Jev：让 AI 决策成为软件的一部分](/posts/2026-09/jev): 介绍 TypeSafe 的 System One Model 和 Jev：它是什么、如何使用，以及它可能带来的影响。
 - [Building effective agents](/posts/2026-05/building-effective-agents): 一个成功设计的 Agent 往往源于简单、可组合的模式，而非复杂的框架。
