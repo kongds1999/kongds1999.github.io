@@ -2,6 +2,8 @@
 
 > 把 Learn Harness Engineering 的七讲合在一篇：可靠执行、Harness 定义、仓库事实来源、指令拆分、跨会话连续、初始化与任务边界。
 
+循环工程坐在 harness 的上一层，笔记见 [learn loop engineering](/posts/articles/learn-loop-engineering)。
+
 ## 模型能力强，不等于执行可靠
 
 <Note>
