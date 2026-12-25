@@ -6,6 +6,29 @@
   data-page-mode="none"
   data-current-path="/" lang="en">
   <head>
+<!-- nav-revalidate: github pages client navigation -->
+<script>
+(function () {
+  var orig = window.fetch;
+  if (!orig || window.__navRevalidate) return;
+  window.__navRevalidate = true;
+  window.fetch = function (input, init) {
+    try {
+      var url = typeof input === "string" ? input : (input && input.url) || "";
+      if (url.indexOf("_mint_nav=1") !== -1) {
+        if (typeof Request !== "undefined" && input instanceof Request) {
+          input = new Request(input, { cache: "no-cache" });
+        } else {
+          init = init ? Object.assign({}, init) : {};
+          init.cache = "no-cache";
+        }
+      }
+    } catch (e) {}
+    return orig.call(this, input, init);
+  };
+})();
+</script>
+
     <!-- AI agents: this page is available as Markdown at /posts/2026-11/orca-git-graph.md. Request it directly or send "Accept: text/markdown". The site index is at /llms.txt. -->
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
