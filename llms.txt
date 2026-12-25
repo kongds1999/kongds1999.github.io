@@ -11,8 +11,8 @@
 - [Mcp server](/docs/openai-agents/developer/mcp_server): 了解如何构建自己的 mcp server 并使用 openai agents sdk 连接
 - [Session 管理](/docs/openai-agents/developer/sessions): 深入解析 OpenAI Agents SDK 的会话持久化与管理架构，涵盖内置 Session、多数据库扩展（SQLite/MySQL/PostgreSQL/Redis/MongoDB）以及企业级多租户落地的架构权衡。
 - [批量工作台](/projects/ai-gallery/batch-workflow): 基于提示词笛卡尔积矩阵、批量状态流转控制与自动化数据标注的工作台体系。
-- [AI 解决方案架构师](/posts/articles/ai-solutions-architect-2027): 按原工作簿 8 页、14 节的顺序与版式落成：岗位边界、云与系统构件、退款路径设计、护栏评估、成本故障，以及四个项目和六个月计划。
-- [AI 原生 CTO](/posts/articles/ai-native-cto): 一份面向旧代码库与董事会的 90 天计划：把 AI 当作能交付、能测量、能交代的系统，而不是一次工具采购。
+- [AI 解决方案架构师](/posts/articles/ai-solutions-architect-2027): Vineer 工作簿的中文凝练：岗位做什么、2027 年为什么值得进入，以及从一朵云、系统构件到退款路径、护栏、成本、故障和六个月计划的练习路线。
+- [AI 原生 CTO](/posts/articles/ai-native-cto): Mark Ajzenstadt 工作簿的中文凝练：把 AI 当作能交付、能测量、能交代的系统，以及面向旧代码库和董事会的 90 天计划。
 - [团队协作](/posts/articles/seh-teamwork): 梳理 James C. Davis《软件工程手册》团队协作部分：个人能力如何经共享语境、信任与协调成为团队能力，以及管理如何在时间里分配、维持和发展这种能力。
 - [learn loop engineering](/posts/articles/learn-loop-engineering): 循环工程把负责 prompt agent 的人换成一套系统：四层栈、五个动作、六个零件、生成器与评判器、真实循环、四笔代价，以及第一个 loop。
 - [learn harness engineering](/posts/articles/learn-harness-engineering): 把 Learn Harness Engineering 的七讲合在一篇：可靠执行、Harness 定义、仓库事实来源、指令拆分、跨会话连续、初始化与任务边界。
